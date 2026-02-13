@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blossom Gift Gallery | Sector 141 Noida</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --p: #ff2a6d; --s: #ff85a1; --bg: #fffafb; --text: #333; }
+        body { font-family: 'Poppins', sans-serif; margin: 0; background: var(--bg); color: var(--text); scroll-behavior: smooth; }
+        
+        /* Navigation */
+        nav { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-size: 22px; font-weight: 800; color: var(--p); letter-spacing: 1px; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #555; font-size: 14px; font-weight: 500; }
+
+        /* Hero */
+        .hero { text-align: center; padding: 80px 5%; background: linear-gradient(45deg, #ff2a6d10, #ff85a120); }
+        .hero h1 { font-size: 2.8rem; margin: 0; color: #222; }
+        .hero p { font-size: 1.2rem; color: #666; margin-top: 10px; }
+
+        /* Categories Section */
+        .container { padding: 40px 5%; }
+        .cat-title { border-left: 5px solid var(--p); padding-left: 15px; margin: 40px 0 20px; font-size: 24px; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        
+        .card { background: white; border-radius: 15px; overflow: hidden; transition: 0.3s; border: 1px solid #eee; position: relative; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(255,42,109,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-body { padding: 15px; text-align: center; }
+        .card-body h3 { font-size: 18px; margin: 10px 0; }
+        
+        .btn-order { background: #25d366; color: white; border: none; padding: 10px 15px; border-radius: 8px; text-decoration: none; display: block; font-weight: 600; font-size: 14px; transition: 0.3s; }
+        .btn-order:hover { background: #128c7e; }
+
+        /* WhatsApp Float */
+        .wa-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); z-index: 1000; }
+
+        footer { text-align: center; padding: 40px; background: #222; color: white; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">BLOSSOM GIFTS</div>
+        <div class="nav-links">
+            <a href="#personalized">Personalized</a>
+            <a href="#toys">Toys</a>
+            <a href="#decor">Home Decor</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Har Mauka Bane Khaas...</h1>
+        <p>Sector 141, Noida ki sabse behtareen Gift Gallery</p>
+    </div>
+
+    <div class="container">
+        
+        <h2 class="cat-title" id="personalized">Personalized & Photo Gifts</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1531123414780-f74242c2b052?w=400" alt="Mug">
+                <div class="card-body">
+                    <h3>Photo Mugs & Cushions</h3>
+                    <p>Starting ₹199</p>
+                    <a href="https://wa.me/918595260307?text=I want to order Photo Mug/Cushion" class="btn-order"><i class="fab fa-whatsapp"></i> Order Now</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?w=400" alt="Frame">
+                <div class="card-body">
+                    <h3>Custom Photo Frames</h3>
+                    <p>All Sizes Available</p>
+                    <a href="https://wa.me/918595260307?text=I want to order Photo Frame" class="btn-order"><i class="fab fa-whatsapp"></i> Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="cat-title" id="toys">Soft Toys & Kids Corner</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="data:image/jpeg;base64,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" alt="Teddy">
+                <div class="card-body">
+                    <h3>Premium Teddy Bears</h3>
+                    <p>Starting ₹249</p>
+                    <a href="https://wa.me/918595260307?text=I want to buy Soft Toy" class="btn-order"><i class="fab fa-whatsapp"></i> Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="cat-title" id="decor">Showpieces & Home Decor</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST5toIlL2hrc6k7zbT2PJlIMga5_cEJhQgPA&s" alt="Decor">
+                <div class="card-body">
+                    <h3>Antique Showpieces</h3>
+                    <p>For Home & Office</p>
+                    <a href="https://wa.me/918595260307?text=Show me Home Decor items" class="btn-order"><i class="fab fa-whatsapp"></i> Order Now</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="https://wa.me/918595260307" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p><b>Blossom Gift Gallery</b><br>Shop No. X, Near Yakubpur, Sector 141, Noida<br>Phone: +91 85952 60307</p>
+    </footer>
+
+</body>
+</html>
